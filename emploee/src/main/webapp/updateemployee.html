@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Employee</title>
+  <link rel="stylesheet" href="style/updateemployee.css">
+</head>
+<body>
+  <h1>Update Employee</h1>
+
+  <!-- Search Section -->
+  <form id="searchForm">
+    <label for="employeeID">Enter Employee ID:</label>
+    <input type="text" id="employeeID" name="employeeID" required>
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- Update Form -->
+  <form id="updateForm" style="display:none;">
+    <!-- ✅ Hidden EmployeeID for update -->
+    <input type="hidden" id="hiddenEmployeeID" name="employeeID">
+
+    <h2>Personal Information</h2>
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" id="fullName" name="fullName" required>
+    </div>
+    <div class="form-group">
+      <label>Gender</label>
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other
+    </div>
+    <div class="form-group">
+      <label>Date of Birth</label>
+      <input type="date" id="dob" name="dob">
+    </div>
+    <div class="form-group">
+      <label>Marital Status</label>
+      <select id="maritalStatus" name="maritalStatus">
+        <option value="">Select</option>
+        <option value="Single">Single</option>
+        <option value="Married">Married</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Nationality</label>
+      <input type="text" id="nationality" name="nationality">
+    </div>
+    <div class="form-group">
+      <label>Blood Group</label>
+      <input type="text" id="bloodGroup" name="bloodGroup">
+    </div>
+    <div class="form-group">
+      <label>Father Name</label>
+      <input type="text" id="fatherName" name="fatherName">
+    </div>
+    <div class="form-group">
+      <label>Mother Name</label>
+      <input type="text" id="motherName" name="motherName">
+    </div>
+
+    <h2>Contact Information</h2>
+    <div class="form-group">
+      <label>Mobile Number</label>
+      <input type="text" id="mobileNumber" name="mobileNumber">
+    </div>
+    <div class="form-group">
+      <label>Alternate Number</label>
+      <input type="text" id="alternateNumber" name="alternateNumber">
+    </div>
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" id="email" name="email">
+    </div>
+    <div class="form-group">
+      <label>Permanent Address</label>
+      <textarea id="permanentAddress" name="permanentAddress"></textarea>
+    </div>
+    <div class="form-group">
+      <label>Present Address</label>
+      <textarea id="presentAddress" name="presentAddress"></textarea>
+    </div>
+    <div class="form-group">
+      <label>Emergency Contact Name</label>
+      <input type="text" id="emergencyContactName" name="emergencyContactName">
+    </div>
+    <div class="form-group">
+      <label>Emergency Contact Number</label>
+      <input type="text" id="emergencyContactNumber" name="emergencyContactNumber">
+    </div>
+
+    <h2>Job Details</h2>
+    <div class="form-group">
+      <label>Department</label>
+      <input type="text" id="department" name="department">
+    </div>
+    <div class="form-group">
+      <label>Designation</label>
+      <input type="text" id="designation" name="designation">
+    </div>
+    <div class="form-group">
+      <label>Date of Joining</label>
+      <input type="date" id="dateOfJoining" name="dateOfJoining">
+    </div>
+    <div class="form-group">
+      <label>Employment Type</label>
+      <input type="radio" name="employmentType" value="Permanent"> Permanent
+      <input type="radio" name="employmentType" value="Contract"> Contract
+      <input type="radio" name="employmentType" value="Intern"> Intern
+    </div>
+    <div class="form-group">
+      <label>Reporting Manager</label>
+      <input type="text" id="reportingManager" name="reportingManager">
+    </div>
+    <div class="form-group">
+      <label>Work Location</label>
+      <input type="text" id="workLocation" name="workLocation">
+    </div>
+    <div class="form-group">
+      <label>Shift</label>
+      <select id="shift" name="shift">
+        <option value="">Select</option>
+        <option value="Day">Day</option>
+        <option value="Night">Night</option>
+        <option value="Rotational">Rotational</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Status</label>
+      <select id="status" name="status">
+        <option value="Active">Active</option>
+        <option value="Inactive">Inactive</option>
+        <option value="On Leave">On Leave</option>
+      </select>
+    </div>
+
+    <h2>Financial Details</h2>
+    <div class="form-group">
+      <label>Salary</label>
+      <input type="number" id="salary" name="salary" step="0.01">
+    </div>
+    <div class="form-group">
+      <label>Bank Name</label>
+      <input type="text" id="bankName" name="bankName">
+    </div>
+    <div class="form-group">
+      <label>Account Holder Name</label>
+      <input type="text" id="accountHolderName" name="accountHolderName">
+    </div>
+    <div class="form-group">
+      <label>Account Number</label>
+      <input type="text" id="accountNumber" name="accountNumber">
+    </div>
+    <div class="form-group">
+      <label>IFSC Code</label>
+      <input type="text" id="ifscCode" name="ifscCode">
+    </div>
+    <div class="form-group">
+      <label>PAN Number</label>
+      <input type="text" id="panNumber" name="panNumber">
+    </div>
+    <div class="form-group">
+      <label>Aadhaar Number</label>
+      <input type="text" id="aadhaarNumber" name="aadhaarNumber">
+    </div>
+    <div class="form-group">
+      <label>UAN</label>
+      <input type="text" id="uan" name="uan">
+    </div>
+    <div class="form-group">
+      <label>ESI Number</label>
+      <input type="text" id="esiNumber" name="esiNumber">
+    </div>
+
+    <h2>Education Details</h2>
+    <div class="form-group">
+      <label>Highest Qualification</label>
+      <input type="text" id="highestQualification" name="highestQualification">
+    </div>
+    <div class="form-group">
+      <label>University</label>
+      <input type="text" id="university" name="university">
+    </div>
+    <div class="form-group">
+      <label>Year of Passing</label>
+      <input type="number" id="yearOfPassing" name="yearOfPassing">
+    </div>
+    <div class="form-group">
+      <label>Grade</label>
+      <input type="text" id="grade" name="grade">
+    </div>
+
+    <button type="submit">Update Employee</button>
+  </form>
+
+  <script src="js/updateemployee.js"></script>
+</body>
+</html>

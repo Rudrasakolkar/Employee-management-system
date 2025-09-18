@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Employee</title>
+  <link rel="stylesheet" href="style/deleteemployee.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Delete Employee</h2>
+
+    <form id="deleteForm">
+      <!-- Employee ID with autocomplete -->
+      <div class="form-group">
+        <label for="employeeID">Employee ID</label>
+        <input type="text" id="employeeID" name="employeeID" placeholder="Search Employee ID" required autocomplete="off" />
+        <ul id="employeeSuggestions" class="suggestions"></ul>
+      </div>
+
+      <button type="submit" class="danger">Delete Employee</button>
+    </form>
+
+    <!-- Response / debug area -->
+    <div id="deleteLog"></div>
+  </div>
+
+  <script src="js/deleteemployee.js"></script>
+</body>
+</html>

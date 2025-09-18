@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Tracking</title>
+  <link rel="stylesheet" href="style/attendancetracking.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Attendance Tracking</h1>
+    <form id="attendanceForm">
+      
+      <!-- Employee ID with autocomplete -->
+      <label for="employeeID">Employee ID</label>
+      <input type="text" id="employeeID" name="employeeID" placeholder="Type to search..." required>
+      <ul id="employeeSuggestions" class="autocomplete-list"></ul>
+
+      <!-- Date -->
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <!-- In Time -->
+      <label for="inTime">In Time</label>
+      <input type="time" id="inTime" name="inTime">
+
+      <!-- Out Time -->
+      <label for="outTime">Out Time</label>
+      <input type="time" id="outTime" name="outTime">
+
+      <!-- Status -->
+      <label for="status">Status</label>
+      <select id="status" name="status" required>
+        <option value="">-- Select --</option>
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+        <option value="Leave">Leave</option>
+      </select>
+
+      <button type="submit">Save Attendance</button>
+    </form>
+
+    <hr>
+
+    <h2>Attendance Records</h2>
+    <table id="attendanceTable">
+      <thead>
+        <tr>
+          <th>Employee ID</th>
+          <th>Date</th>
+          <th>In Time</th>
+          <th>Out Time</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="js/attendancetracking.js" defer></script>
+</body>
+</html>

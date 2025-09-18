@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="style/addemployee.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Add Employee</h2>
+    <form id="addemployeeForm" th:action="@{/addemployee}" method="POST">
+      <label for="fullName">Full Name:</label>
+      <input type="text" id="fullName" name="fullName" placeholder="Enter full name" required>
+
+      <label for="contact">Contact Details:</label>
+      <input type="text" id="contact" name="contact" placeholder="Enter contact details" required>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="jobTitle">Job Title:</label>
+      <input type="text" id="jobTitle" name="jobTitle" placeholder="Enter job title" required>
+
+      <label for="department">Department:</label>
+      <input type="text" id="department" name="department" placeholder="Enter department" required>
+
+      <label for="manager">Reporting Manager:</label>
+      <input type="text" id="manager" name="manager" placeholder="Enter reporting manager" required>
+
+      <label for="doj">Date of Joining:</label>
+      <input type="date" id="doj" name="doj" required>
+
+      <label for="status">Employment Status:</label>
+      <input type="text" id="status" name="status" placeholder="Enter employment status" required>
+
+      <label for="location">Work Location:</label>
+      <input type="text" id="location" name="location" placeholder="Enter work location" required>
+
+      <button type="submit" class="btn">Add Employee</button>
+    </form>
+  </div>
+  <script src="js/addemployee.js"></script>
+</body>
+</html>

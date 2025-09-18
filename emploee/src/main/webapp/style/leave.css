@@ -1,0 +1,140 @@
+/* leave.css - styled similar to attendancetracking.css and department.css */
+
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form Layout */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 20px;
+  margin-bottom: 20px;
+}
+
+form label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: block;
+}
+
+form input,
+form select,
+form textarea,
+form button {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Textarea (for reason field) */
+form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+/* Button Styling */
+form button {
+  grid-column: span 2;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 10px;
+  transition: background 0.2s ease;
+  border: none;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+/* Autocomplete Suggestions */
+.autocomplete-list {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  max-height: 150px;
+  overflow-y: auto;
+  margin-top: -5px;
+  border-radius: 5px;
+  list-style: none;
+  padding: 0;
+  width: calc(100% - 2px);
+  z-index: 1000;
+}
+
+.suggestion-item {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.suggestion-item:hover {
+  background: #f0f0f0;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  border: 1px solid #e0e0e0;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+table th {
+  background: #007bff;
+  color: #fff;
+  font-weight: 700;
+}
+
+table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+table tr:hover {
+  background: #f1f1f1;
+}
+
+/* Responsive Behaviour */
+@media (max-width: 720px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  form button {
+    width: 100%;
+  }
+
+  .autocomplete-list {
+    width: 100%;
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leave Request History</title>
+  <link rel="stylesheet" href="style/leavehistroy.css">
+</head>
+<body>
+  <div class="container">
+    <div class="leave-history">
+      <div class="header">
+        <h2>Leave Request History</h2>
+        <div class="filters">
+          <!-- Leave Type Dropdown -->
+          <select id="leave-type-filter">
+            <option value="">Leave Type</option>
+            <option value="Vacation">Vacation</option>
+            <option value="Sick">Sick</option>
+            <option value="Casual">Casual</option>
+            <option value="Maternity">Maternity</option>
+            <option value="Annual">Annual</option>
+          </select>
+
+          <!-- Leave Status Dropdown -->
+          <select id="leave-status-filter">
+            <option value="">Leave Status</option>
+            <option value="Pending">Pending</option>
+            <option value="Approved">Approved</option>
+            <option value="Rejected">Rejected</option>
+          </select>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Leave Type</th>
+            <th>Dates Requested</th>
+            <th>Reason</th>
+            <th>Submitted On</th>
+            <th>Status</th>
+            <th>Assigned To</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Dynamic Data Will Be Injected Here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

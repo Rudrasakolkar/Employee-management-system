@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonus Management</title>
+  <link rel="stylesheet" href="style/bonus.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Bonus Management</h2>
+
+    <!-- Bonus Form -->
+    <form id="bonusForm">
+      <div>
+        <label for="employeeID">Employee ID</label>
+        <input type="text" id="employeeID" name="employeeID" placeholder="Enter or search Employee ID" required />
+        <ul id="employeeSuggestions"></ul>
+      </div>
+
+      <div>
+        <label for="bonusAmount">Bonus Amount</label>
+        <input type="number" id="bonusAmount" name="bonusAmount" step="0.01" required />
+      </div>
+
+      <div>
+        <label for="bonusType">Bonus Type</label>
+        <select id="bonusType" name="bonusType" required>
+          <option value="">Select</option>
+          <option value="Performance">Performance</option>
+          <option value="Festival">Festival</option>
+          <option value="Year-End">Year-End</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="bonusDate">Bonus Date</label>
+        <input type="date" id="bonusDate" name="bonusDate" required />
+      </div>
+
+      <div>
+        <label for="remarks">Remarks</label>
+        <textarea id="remarks" name="remarks" rows="2"></textarea>
+      </div>
+
+      <button type="submit">Submit Bonus</button>
+    </form>
+
+    <!-- Bonus Records Table -->
+    <table id="bonusTable">
+      <thead>
+        <tr>
+          <th>Employee ID</th>
+          <th>Bonus Amount</th>
+          <th>Bonus Type</th>
+          <th>Date</th>
+          <th>Remarks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Rows will be added dynamically -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/bonus.js"></script>
+</body>
+</html>
